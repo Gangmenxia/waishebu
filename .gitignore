@@ -1,2 +1,37 @@
-.DS_Store
-*.tmp
+# 外设簿网页源码包。默认忽略全部文件，只放行下列项目文件。
+# 本地配置、密钥、用户上传、截图、日志、缓存和压缩包均不在清单内。
+# 构建时由 work/launch/package.cjs 按网页引用的图片包重新生成。
+*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/catalog.csv
+!/.github/
+!/.github/workflows/
+!/.github/workflows/pages.yml
+!/tools/
+!/tools/check.cjs
+!/tools/refresh.cjs
+!/tools/coverage.json
+!/docs/
+!/docs/.nojekyll
+!/docs/index.html
+!/docs/style.css
+!/docs/news.json
+!/docs/media/
+!/docs/catalog.js
+!/docs/media/set-01.js
+!/docs/media/set-02.js
+!/docs/media/set-03.js
+!/docs/media/set-04.js
+!/docs/media/set-05.js
+!/docs/media/set-06.js
+!/docs/media/set-07.js
+!/docs/media/set-08.js
+!/docs/media/set-09.js
+!/docs/media/set-10.js
+!/docs/media/set-11.js
+!/docs/media/set-12.js
+!/docs/media/set-13.js
+!/docs/media/set-14.js
+!/docs/app.js

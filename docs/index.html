@@ -3,29 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#000000">
+<meta name="theme-color" content="#0b0c0e">
 <meta name="referrer" content="no-referrer">
-<title>外设簿 · 我的装备名片</title>
+<title>外设簿 · 我的名片</title>
 <link rel="stylesheet" href="./style.css">
 </head>
-<body class="home">
-<header class="desktop">
-  <div class="brand"><span id="logo"></span>外设簿<span class="divider"></span><span class="proto">交互原型</span></div>
-  <button id="reset" data-go="reset"></button>
-</header>
-<main>
-  <div class="device">
-    <div id="phone">
-      <div id="page"></div>
-      <div id="top"></div>
-      <div id="layers" hidden></div>
-      <div id="toast" role="status" aria-live="polite"></div>
-      <div class="home-indicator"></div>
-    </div>
-  </div>
-  <aside id="side" class="desktop" hidden></aside>
-</main>
-<input type="file" accept="image/*" id="file" hidden>
+<body>
+<header id="top"></header>
+<main id="page"></main>
+<div id="layers" hidden></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<input type="file" accept="image/jpeg,image/webp,image/png,image/avif" id="file" hidden>
 <script src="./catalog.js"></script>
 <script src="./media/set-01.js"></script>
 <script src="./media/set-02.js"></script>
@@ -40,6 +28,7 @@
 <script src="./media/set-11.js"></script>
 <script src="./media/set-12.js"></script>
 <script src="./media/set-13.js"></script>
+<script src="./media/set-14.js"></script>
 <script src="./app.js"></script>
 </body>
 </html>

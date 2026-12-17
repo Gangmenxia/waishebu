@@ -1519,6 +1519,66 @@ const catalog={
       "report": "https://www.ithome.com/1/041/938.htm",
       "scene": true,
       "light": false
+    },
+    {
+      "file": "rog259ace",
+      "pic": "products-rog259ace",
+      "brand": "ROG",
+      "cat": "显示器",
+      "name": "Strix OLED XG259QDPG Ace",
+      "model": "ROG Strix OLED XG259QDPG Ace",
+      "spec": "黑色 · 24.5 英寸 · 560 Hz",
+      "color": "黑色",
+      "about": "24.5 英寸电竞屏采用 RGB 条纹排列的 QD-OLED 面板，分辨率为 1920 × 1080。支架可调节高度、俯仰和转向，支持竖屏。",
+      "raw": "https://dlcdnwebimgs.asus.com/gain/EDFAEA90-8C52-4F39-932D-E0F250541081",
+      "src": "https://rog.asus.com/monitors/23-to-24-5-inches/rog-strix-oled-xg259qdpg-ace/",
+      "report": "https://www.ithome.com/1/043/330.htm",
+      "light": false
+    },
+    {
+      "file": "retro68he",
+      "pic": "products-retro68he",
+      "brand": "八位堂",
+      "cat": "键盘",
+      "name": "Retro 68HE",
+      "model": "八位堂 Retro 68HE",
+      "spec": "银色 · 65% 配列 · 有线磁轴",
+      "color": "银色",
+      "about": "这款 65% 配列键盘配有铝合金机身和独立控制区。键帽采用银色涂装，按键旁的灯条会跟随按压深度变化。",
+      "raw": "https://shop.8bitdo.com/cdn/shop/files/85HF03_Retro_68__front_packaging_1_2026-11-30.jpg?v=1797406052&width=1946",
+      "src": "https://shop.8bitdo.com/products/8bitdo-retro-68he-gaming-keyboard-aluminum",
+      "report": "https://www.ithome.com/1/043/321.htm",
+      "light": true
+    },
+    {
+      "file": "zynoou75",
+      "pic": "products-zynoou75",
+      "brand": "Zynoo",
+      "cat": "键盘",
+      "name": "U75",
+      "model": "Zynoo U75",
+      "spec": "银色 · 75% 配列 · 可换分裂空格",
+      "color": "银色",
+      "about": "全铝有线磁轴键盘，空格区可以装一枚长键，也能拆成三枚独立按键。使用玉刃轴 2.0，支持 8 kHz 回报率。",
+      "raw": "https://zynoo.cn/uploads/images/20261214/25ff40685f9d41185667b726f207d450.png",
+      "src": "https://zynoo.cn/index/index/product/id/25.html",
+      "report": "https://www.ithome.com/1/043/148.htm",
+      "light": false
+    },
+    {
+      "file": "nxdkt08pro",
+      "pic": "products-nxdkt08pro",
+      "brand": "Nextorage",
+      "cat": "其他",
+      "name": "NX-DKT08PRO",
+      "model": "Nextorage NX-DKT08PRO",
+      "spec": "深灰色 · 雷电 5 · 14 合 1 扩展坞",
+      "color": "深灰色",
+      "about": "这款桌面扩展坞提供两个雷电 5 下行接口、两个 HDMI 接口和一个 2.5G 网口。机身还集成 SD 与 microSD 读卡器，可给笔记本提供最高 140 W 供电。",
+      "raw": "https://www.nextorage.net/wp-content/uploads/2026/12/dkt08pro_main_v2.png",
+      "src": "https://www.nextorage.net/accessory/dkt08pro/",
+      "report": "https://www.ithome.com/1/043/084.htm",
+      "light": false
     }
   ],
   "covers": [
@@ -1556,6 +1616,58 @@ const catalog={
     }
   ],
   "stories": [
+    {
+      "date": "2026-12-17",
+      "time": "12:01",
+      "url": "https://www.ithome.com/1/043/330.htm",
+      "file": "rog259ace",
+      "cat": "显示器",
+      "tag": "官网亮相",
+      "title": "ROG XG259QDPG Ace 电竞显示器登上全球官网",
+      "sub": "24.5 英寸屏幕支持 560 Hz 刷新率",
+      "body": "华硕在全球官网公布了这款 24.5 英寸 OLED 显示器的规格。它在 1080p 下支持 560 Hz，标称灰阶响应时间为 0.03 毫秒。页面公布了产品参数，国行售价与开售时间仍待确认。",
+      "source": "IT之家",
+      "photo": "products-rog259ace"
+    },
+    {
+      "date": "2026-12-17",
+      "time": "11:25",
+      "url": "https://www.ithome.com/1/043/321.htm",
+      "file": "retro68he",
+      "cat": "键盘",
+      "tag": "海外预订",
+      "title": "八位堂首款磁轴键盘 Retro 68HE 开放海外预订",
+      "sub": "铝制机身配银色键帽，支持 8 kHz 有线回报率",
+      "body": "八位堂在海外官方商城列出 Retro 68HE，标价 179.99 美元。它以铂金版 GameCube 为设计灵感，采用 65% 配列，附三组不同倾角的脚垫。商店标注的计划发货日是 2027 年 2 月 25 日。",
+      "source": "IT之家",
+      "photo": "products-retro68he"
+    },
+    {
+      "date": "2026-12-16",
+      "time": "21:35",
+      "url": "https://www.ithome.com/1/043/148.htm",
+      "file": "zynoou75",
+      "cat": "键盘",
+      "tag": "国行发售",
+      "title": "Zynoo U75 开售，空格键可一分为三",
+      "sub": "75% 配列，全铝机身，首发价 849 元",
+      "body": "据 12 月 16 日报道，Zynoo U75 已于 12 月 15 日在中国大陆发售，首发价 849 元。它保留了 75% 配列的紧凑布局，玩家可把一枚 6.25U 长空格换成三枚短键，给拇指多留两个按键位置。",
+      "source": "IT之家",
+      "photo": "products-zynoou75"
+    },
+    {
+      "date": "2026-12-16",
+      "time": "19:15",
+      "url": "https://www.ithome.com/1/043/084.htm",
+      "file": "nxdkt08pro",
+      "cat": "其他",
+      "tag": "日本发布",
+      "title": "Nextorage 发布 14 合 1 雷电 5 扩展坞",
+      "sub": "日本市场发售日定为 12 月 17 日",
+      "body": "Nextorage 于 12 月 16 日在日本公布 NX-DKT08PRO，并宣布从 12 月 17 日起在日本亚马逊发售。它能同时连接两台 HDMI 显示器，还留有两个雷电 5 下行口，方便接入高速存储设备。",
+      "source": "IT之家",
+      "photo": "products-nxdkt08pro"
+    },
     {
       "date": "2026-12-16",
       "time": "15:07",
@@ -1819,5 +1931,5 @@ const catalog={
     }
   ],
   "leadImage": "https://www.kzzi.com/media/products/7b5430a04a8142f99c3a14f8e6f477f2.jpg",
-  "checked": "2026-12-16"
+  "checked": "2026-12-17"
 }
