@@ -376,10 +376,14 @@ function external(url,label){
 }
 function showStory(s){
  const q=s.file?catalog.gears.find(m=>m.file===s.file):null
- const art=s.photo?'<div class="articlePhoto '+(q?.light?'paper':q?.scene||s.photo?.endsWith('-news')?'fullpic':'')+'">'+image(s.photo,s.title)+'</div>':''
+ const art=s.photo?'<div class="articlePhoto '+(s.light||q?.light?'paper':q?.scene||s.photo?.endsWith('-news')?'fullpic':'')+'">'+image(s.photo,s.title)+'</div>':''
  const related=s.file==='rfk_3'?btn('otherGear','查看联名鼠标垫 '+icon('arrow',14),'otherGear'):''
  const foot=q?footer('readProduct','查看这款外设','grid'):'<a href="'+esc(s.url)+'" target="_blank" rel="noreferrer noopener" class="big pill hot">查看来源原文'+icon('forward',18)+'</a>'
- sheet('新品快讯',`<article>${art}<div class="briefTags"><span>${esc(s.tag)}</span>${esc(s.source)} · ${esc(s.date.replaceAll('-','.'))}${s.time?' '+s.time:''}</div><h2>${esc(s.title)}</h2><p>${esc(s.body)}</p>${q?external(s.url,'阅读原文'):''}${related}${s.photo==='x5-news'||q?.credit?'<div class="credit">图片来自 IT之家报道</div>':s.photo==='kzzi-news'?'<div class="credit">'+external(catalog.leadImage,'珂芝官网原图')+'</div>':''}</article>`,foot)
+ let credit=''
+ if(s.photoSource)credit=external(s.photoSource,'查看原图 · '+s.source)
+ else if(s.photo==='x5-news'||q?.credit)credit='图片来自 IT之家报道'
+ else if(s.photo==='kzzi-news')credit=external(catalog.leadImage,'珂芝官网原图')
+ sheet('新品快讯',`<article>${art}<div class="briefTags"><span>${esc(s.tag)}</span>${esc(s.source)} · ${esc(s.date.replaceAll('-','.'))}${s.time?' '+s.time:''}</div><h2>${esc(s.title)}</h2><p>${esc(s.body)}</p>${q?external(s.url,'阅读原文'):''}${related}${credit?'<div class="credit">'+credit+'</div>':''}</article>`,foot)
  if(q)$('[data-go="readProduct"]').onclick=()=>product(q,()=>showStory(s),false)
  if(related)$('[data-go="otherGear"]').onclick=()=>product(byPic('products-rfp_12'),()=>showStory(s),false)
 }
@@ -438,7 +442,7 @@ function readBrand(html,id){
 const byDate=(a,b)=>(b.date+(b.time||'00:00')).localeCompare(a.date+(a.time||'00:00'))
 function storyKey(s){return s.url.replace(/\/$/,'')}
 function mergeFeed(incoming){
- const present=new Set(catalog.stories.map(storyKey))
+ const present=new Set([...catalog.stories.map(storyKey),...(catalog.excludedNews||[])])
  const output=new Map()
  for(const n of incoming){
   if(!validNews(n)||present.has(storyKey(n)))continue
@@ -1078,7 +1082,7 @@ function drawNews(){
  el.innerHTML=(route==='home'?feed.slice(0,3):feed).map((s,i)=>{
   const q=byPic(s.photo)
   const art=s.photo?image(s.photo,s.title):icon(s.cat,64,1.25)
-  return btn('story',`<div class="newsImage ${q?.light?'paper':q?.scene||s.photo?.endsWith('-news')?'fullpic':''}">${art}</div><div class="newsText"><small>${esc(s.source)}<time>${esc(s.date.replaceAll('-','.'))}</time></small><h3>${esc(s.title)}</h3></div>`,'story',s.title,i)
+  return btn('story',`<div class="newsImage ${s.light||q?.light?'paper':q?.scene||s.photo?.endsWith('-news')?'fullpic':''}">${art}</div><div class="newsText"><small>${esc(s.source)}<time>${esc(s.date.replaceAll('-','.'))}</time></small><h3>${esc(s.title)}</h3></div>`,'story',s.title,i)
  }).join('')
  displayStatus()
 }

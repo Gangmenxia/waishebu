@@ -1579,6 +1579,52 @@ const catalog={
       "src": "https://www.nextorage.net/accessory/dkt08pro/",
       "report": "https://www.ithome.com/1/043/084.htm",
       "light": false
+    },
+    {
+      "file": "kcm8he",
+      "brand": "Keychron",
+      "name": "M8 HE 8K",
+      "color": "黑紫色",
+      "spec": "黑紫色 · 55 克 · 三模",
+      "src": "https://www.keychron.com/products/keychron-m8-he-8k-wireless-mouse",
+      "light": false,
+      "about": "碳纤维复合材料外壳搭配磁光微动，支持 12 档触发深度。搭载 PixArt 3950 传感器，有线与 2.4 GHz 连接均支持最高 8 kHz 回报率，另可通过蓝牙连接。",
+      "pic": "products-kcm8he",
+      "cat": "鼠标",
+      "model": "Keychron M8 HE 8K",
+      "raw": "https://www.keychron.com/cdn/shop/files/Keychron-M8-HE-Wireless-Mouse-menu.png?v=1797423137&width=400",
+      "report": "https://www.techpowerup.com/355906/keychron-expands-magnetic-switch-gaming-mouse-line-up-with-55-g-carbon-fiber-m8-he-8k"
+    },
+    {
+      "file": "adalc",
+      "brand": "山业",
+      "name": "AD-ALCHDDP",
+      "color": "深灰色",
+      "spec": "深灰色 · USB-C 转 HDMI 或 DP",
+      "src": "https://www.sanwa.co.jp/product/syohin?code=AD-ALCHDDP",
+      "light": true,
+      "about": "SANWA 的 USB-C 视频转接器采用二合一插口，可插一根 HDMI 或 DisplayPort 线，最高输出 4K 60 Hz。主机的 USB-C 接口需支持 DisplayPort Alt 模式。",
+      "pic": "products-adalc",
+      "cat": "其他",
+      "model": "山业 AD-ALCHDDP",
+      "raw": "https://cdn.sanwa.co.jp/product/syohin_img/A/AD-ALCHDDP_MX.jpg",
+      "report": "https://www.ithome.com/1/043/647.htm"
+    },
+    {
+      "file": "jnx5k40",
+      "brand": "JAPANNEXT",
+      "name": "JN-X5K40",
+      "color": "黑色",
+      "spec": "黑色 · 40 英寸 · 75 Hz",
+      "src": "https://jp.japannext.com/products/jn-x5k40",
+      "light": true,
+      "credit": "IT之家",
+      "about": "40 英寸超宽 IPS 面板采用 2500R 曲率，分辨率为 5120 × 2160。支架可调高度和俯仰角，USB-C 支持视频传输和最高 90 W 供电。",
+      "pic": "products-jnx5k40",
+      "cat": "显示器",
+      "model": "JAPANNEXT JN-X5K40",
+      "raw": "https://img.ithome.com/newsuploadfiles/2026/12/29dea599-7edf-4cce-8491-375128433f5c.jpg",
+      "report": "https://www.ithome.com/1/043/518.htm"
     }
   ],
   "covers": [
@@ -1616,6 +1662,104 @@ const catalog={
     }
   ],
   "stories": [
+    {
+      "date": "2026-12-18",
+      "time": "10:31",
+      "url": "https://www.ithome.com/1/043/878.htm",
+      "source": "IT之家",
+      "cat": "音箱",
+      "tag": "国行新配色",
+      "title": "小米蓝牙音箱 Pro 新增摩卡红配色",
+      "body": "小米在中国大陆公布了摩卡红版蓝牙音箱 Pro，红色机身配香槟金饰边。这次更新的是外观，音箱仍由 15 W 高音单元和 35 W 低音单元组成，两台可以配成立体声。",
+      "photo": "post-p8780",
+      "photoSource": "https://img.ithome.com/newsuploadfiles/2026/12/7232d606-57ee-4844-bd00-c998d2884a85.png"
+    },
+    {
+      "date": "2026-12-18",
+      "time": "04:14",
+      "url": "https://www.techpowerup.com/355906/keychron-expands-magnetic-switch-gaming-mouse-line-up-with-55-g-carbon-fiber-m8-he-8k",
+      "source": "TechPowerUp",
+      "cat": "鼠标",
+      "tag": "海外上架",
+      "title": "Keychron M8 HE 8K 上架，主键触发深度分 12 档",
+      "body": "Keychron 海外商城已上架 M8 HE 8K，标价 69.99 美元，页面提示缺货时需等补货后发运。鼠标重 55 克，玩家可以在网页驱动中为主键调整触发深度，或开启快速触发。",
+      "file": "kcm8he",
+      "photo": "products-kcm8he"
+    },
+    {
+      "date": "2026-12-18",
+      "tag": "日本发售日",
+      "source": "SB C&S",
+      "url": "https://prtimes.jp/main/html/rd/p/000001120.000022656.html",
+      "cat": "手柄",
+      "title": "Turtle Beach 三款无线手柄在日本发售",
+      "body": "日本经销商 SB C&S 公布的发售日为 12 月 18 日。图中的 Stealth Ultra II 可用内置触屏调整按键映射。Stealth Flip 可以在摇杆和触控板之间切换，Rematch Wireless RGB 则配有可调灯光。",
+      "photo": "post-turtlepr2",
+      "photoSource": "https://prcdn.freetls.fastly.net/release_image/22656/1120/22656-1120-503ea3449864ef0a7c50070c0fdcba84-990x990.png?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff",
+      "light": true
+    },
+    {
+      "date": "2026-12-18",
+      "tag": "日本发售日",
+      "source": "Tenyo",
+      "url": "https://prtimes.jp/main/html/rd/p/000000020.000182787.html",
+      "cat": "鼠标垫",
+      "title": "Tenyo 两款《哈利·波特》桌垫在日本公开发售",
+      "body": "继 12 月 11 日限定渠道先行销售后，Tenyo 将日本常规发售日定为 12 月 18 日。霍格沃茨校徽款（BDAG-03）和活点地图款（BDAG-04）均为 50 × 30 厘米，采用天然橡胶底，每款含税 2,750 日元。",
+      "photo": "post-mat1",
+      "photoSource": "https://prcdn.freetls.fastly.net/release_image/182787/20/182787-20-42d16be235d4ffbe60a56ff187281a96-1000x1000.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff",
+      "light": true
+    },
+    {
+      "date": "2026-12-17",
+      "time": "21:53",
+      "url": "https://www.ithome.com/1/043/745.htm",
+      "source": "IT之家",
+      "cat": "其他",
+      "tag": "欧洲开售",
+      "title": "华硕 XG Core 外接显卡坞在德国和奥地利开售",
+      "body": "华硕宣布 XG Core 已在德国、奥地利和瑞士上市，德国和奥地利的建议零售价为 1,199 欧元。显卡坞内置 75 W 的 Radeon RX 9060 XT LP，配有 16 GB 显存，可通过 USB4 接入电脑。",
+      "photo": "post-p7450",
+      "photoSource": "https://img.ithome.com/newsuploadfiles/2026/12/396a0db9-5f7c-4991-87da-4c651087011b.jpg",
+      "light": true
+    },
+    {
+      "date": "2026-12-17",
+      "time": "19:27",
+      "url": "https://www.ithome.com/1/043/713.htm",
+      "source": "IT之家",
+      "cat": "键盘",
+      "tag": "国内发布",
+      "title": "来酷斗战者 Z6+ 磁轴键盘采用 60% 配列",
+      "body": "来酷在国内推出斗战者 Z6+，定价 599 元。铝制机身前沿集成斜面手托，键盘支持 8 kHz 回报率，提供皓月白、曜夜黑、雾透粉和星舰灰四种配色。",
+      "photo": "post-zpic2",
+      "photoSource": "https://img.ithome.com/newsuploadfiles/2026/12/5a993831-cdf7-4ad7-a82f-0d1d51a620b5.jpg",
+      "light": true
+    },
+    {
+      "date": "2026-12-17",
+      "time": "18:26",
+      "url": "https://www.ithome.com/1/043/647.htm",
+      "source": "IT之家",
+      "cat": "其他",
+      "tag": "日本发售",
+      "title": "山业 AD-ALCHDDP 转接器用一个插口兼容两种视频线",
+      "body": "山业于 12 月 16 日在日本公布发售信息，含税定价 5,280 日元。将转接器接到支持视频输出的 USB-C 口后，可任选 HDMI 或 DisplayPort 线连接一台显示器，两种接法均支持 4K 60 Hz。",
+      "file": "adalc",
+      "photo": "products-adalc"
+    },
+    {
+      "date": "2026-12-17",
+      "time": "16:08",
+      "url": "https://www.ithome.com/1/043/518.htm",
+      "source": "IT之家",
+      "cat": "显示器",
+      "tag": "日本开售",
+      "title": "JAPANNEXT 在日本开售 40 英寸曲面屏 JN-X5K40",
+      "body": "JN-X5K40 于 12 月 17 日在日本开售，含税 119,980 日元。这块 21∶9 的曲面屏分辨率为 5120 × 2160，刷新率为 75 Hz，接入笔记本时可通过 USB-C 提供最高 90 W 供电。",
+      "file": "jnx5k40",
+      "photo": "products-jnx5k40"
+    },
     {
       "date": "2026-12-17",
       "time": "12:01",
@@ -1931,5 +2075,10 @@ const catalog={
     }
   ],
   "leadImage": "https://www.kzzi.com/media/products/7b5430a04a8142f99c3a14f8e6f477f2.jpg",
-  "checked": "2026-12-17"
+  "excludedNews": [
+    "https://www.ithome.com/1/043/230.htm",
+    "https://www.ithome.com/1/043/297.htm",
+    "https://www.ithome.com/1/043/849.htm"
+  ],
+  "checked": "2026-12-18"
 }
